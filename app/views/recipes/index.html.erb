@@ -1,0 +1,38 @@
+<h2> Mis Recetas (<%= @recipes.count %>)</h2>
+
+<% if @recipes.empty? %>
+    <p>No hay recetas aún. <br>
+        <%= link_to "Crea el primero", new_recipe_path %>
+    </p>
+
+<% else %>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Pasos</th>
+                <th>Imagen</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% @recipes.each do |recipe| %>
+                <tr>
+                    <td><%= recipe.name %></td>
+                    <td><%= recipe.steps %></td>
+                    <td><%= image_tag recipe.image, width: 100 %></td>
+                    <td>
+                        <%= link_to "Ver", recipe_path(recipe) %>
+                        <%= link_to "Editar", edit_recipe_path(recipe) %>
+                        <%= link_to "Eliminar", recipe_path(recipe),
+                            data: {
+                                turbo_method: :delete,
+                                turbo_confirm: "¿Seguro que quiere eliminar la receta #{recipe.name}?"
+                            }
+                        %>
+                    </td> 
+                </tr> 
+            <% end %>
+        </tbody>
+    </table>
+<% end %>

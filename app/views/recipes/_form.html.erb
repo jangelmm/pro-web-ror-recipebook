@@ -1,0 +1,30 @@
+<%# Este archivo se usa tanto en new como en edit%>
+<%= form_with model: recipe do |f| %>
+
+    <%# Si hay errores de validación, se muestrán aquí%>
+    <% if recipe.errors.any? %>
+        <div class = "error-box" >
+            <% recipe.errors.full_messages each do |msg| %>
+                <p> <%= msg %> </p>
+            <% end %> 
+        </div>
+    <% end %>
+
+    <div class="field">
+        <%= f.label :name, "Nombre"%>
+        <%= f.text_field :name, placeholder: "Ej. Mole" %>
+    </div>
+
+    <div class="field">
+        <%= f.label :steps, "Pasos" %>
+        <%= f.text_area :steps, rows: 5 %>
+    </div>
+
+    <div class="field">
+        <%= f.label :image, "Imagen" %>
+        <%= f.file_field :image %>
+    </div>
+
+    <%= f.submit recipe.new_record? ? "Crear receta" : "Guardar Cambios" %>
+
+<% end %>

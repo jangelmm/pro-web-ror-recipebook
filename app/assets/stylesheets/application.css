@@ -1,0 +1,226 @@
+/* ====================================
+   1. Base General
+==================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fff8e7; /* crema claro */
+  color: #4a2c2a; /* marrón suave */
+}
+
+
+/* ====================================
+   2. Header
+==================================== */
+
+header {
+  background-color: #c0392b; /* rojo cocina */
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+
+/* ====================================
+   3. Títulos
+==================================== */
+
+h2 {
+  margin: 30px;
+  color: #b03a2e;
+}
+
+
+/* ====================================
+   4. Notificaciones
+==================================== */
+
+.notice {
+  width: 90%;
+  margin: 20px auto;
+  padding: 10px;
+  background-color: #f9e79f; /* amarillo suave */
+  border: 1px solid #f4d03f;
+  border-radius: 5px;
+}
+
+
+/* ====================================
+   5. Tabla (Index)
+==================================== */
+
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #f4d03f; /* amarillo mostaza */
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  vertical-align: top;
+}
+
+tbody tr:hover {
+  background-color: #fdf2e9;
+}
+
+td img {
+  border-radius: 6px;
+}
+
+
+/* ====================================
+   6. Links Generales
+==================================== */
+
+a {
+  color: #b03a2e;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Link eliminar (último link) */
+a[data-turbo-method="delete"] {
+  color: #922b21;
+}
+
+
+/* ====================================
+   7. Formulario
+==================================== */
+
+form {
+  width: 50%;
+  margin: 30px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+textarea,
+input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+input[type="submit"] {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #922b21;
+}
+
+
+/* ====================================
+   8. Errores
+==================================== */
+
+.error-box {
+  background-color: #f8d7da;
+  border: 1px solid #e6b0aa;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+
+/* ====================================
+   9. Show - Dos Columnas
+==================================== */
+
+.recipe-container {
+  width: 85%;
+  margin: 30px auto;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.recipe-image {
+  flex: 1;
+  display: flex;  
+  justify-content: center;
+  align-items: center;
+}
+
+.recipe-image img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.recipe-body {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  line-height: 1.6;
+}
+
+
+/* ====================================
+   10. Acciones en Show
+==================================== */
+
+.actions {
+  width: 85%;
+  margin: 0 auto 10px auto;
+}

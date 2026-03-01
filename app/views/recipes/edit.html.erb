@@ -1,0 +1,5 @@
+<h2>Editar <% @recipe.name %> </h2>
+
+<%= render "form", recipe: @recipe %>
+
+<%= link_to "Cancelar", recipe_path(@recipe) %>
